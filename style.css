@@ -1,0 +1,69 @@
+body {
+    margin: 0;
+    font-family: Arial;
+}
+
+/* Navbar */
+nav {
+    display: flex;
+    justify-content: space-between;
+    background: black;
+    color: white;
+    padding: 10px 20px;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+}
+
+nav ul li {
+    margin: 0 10px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+}
+
+/* Sections */
+section {
+    padding: 50px;
+    text-align: center;
+}
+
+#home {
+    background: #222;
+    color: white;
+}
+
+/* Projects */
+.project {
+    border: 1px solid gray;
+    padding: 15px;
+    margin: 10px;
+    border-radius: 10px;
+}
+
+/* Calculator */
+.calculator {
+    display: none;
+    position: fixed;
+    top: 20%;
+    left: 40%;
+    background: white;
+    padding: 20px;
+    border: 2px solid black;
+}
+
+.calculator input {
+    width: 100%;
+    height: 40px;
+    margin-bottom: 10px;
+}
+
+.buttons button {
+    width: 50px;
+    height: 40px;
+    margin: 5px;
+}
